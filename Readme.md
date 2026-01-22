@@ -6,21 +6,21 @@ This project simulates a real-world Cloud Security / DevSecOps scenario, inspire
 
 🚨 Problem Statement
 
-Misconfigured Amazon S3 buckets are one of the most common causes of cloud data breaches.
+1.Misconfigured Amazon S3 buckets are one of the most common causes of cloud data breaches.
 
-A single disabled Public Access Block can expose sensitive data
+2.A single disabled Public Access Block can expose sensitive data
 
-Manual checks do not scale in large AWS environments
+3.Manual checks do not scale in large AWS environments
 
-Companies need automated security scanners to detect risks early
+4.Companies need automated security scanners to detect risks early
 
 ✅ Solution
 
-This project implements an AWS S3 Security Scanner that:
+1.This project implements an AWS S3 Security Scanner that:
 
-Connects securely to AWS using IAM credentials
+2.Connects securely to AWS using IAM credentials
 
-Audits all S3 buckets in an account
+3.Audits all S3 buckets in an account
 
 Detects:
 
@@ -67,17 +67,17 @@ AWS-C-Guard/
 
 🚀 How It Works
 
-Authenticates with AWS using IAM credentials
+* Authenticates with AWS using IAM credentials
 
-Uses Boto3 to fetch all S3 buckets
+* Uses Boto3 to fetch all S3 buckets
 
-Loops through each bucket
+* Loops through each bucket
 
-Retrieves Public Access Block configuration
+* Retrieves Public Access Block configuration
 
-Flags security findings without crashing on errors
+* Flags security findings without crashing on errors
 
-Outputs a clear security report
+* Outputs a clear security report
 
 ▶️ Running the Scanner
 1️⃣ Activate Virtual Environment
@@ -119,26 +119,26 @@ Scan complete: 0 issues found
 
 🔐 Security Best Practices Followed
 
-Used IAM user, not root account
+* Used IAM user, not root account
 
-Credentials stored securely (never committed)
+* Credentials stored securely (never committed)
 
-Least privilege discussed (Admin only for learning)
+* Least privilege discussed (Admin only for learning)
 
-Error handling prevents scan failure
+* Error handling prevents scan failure
 
-No hardcoded secrets
+* No hardcoded secrets
 
 📚 What I Learned
 
-AWS IAM & secure authentication
+* AWS IAM & secure authentication
 
-Automating cloud security checks
+* Automating cloud security checks
 
-Real-world S3 misconfiguration risks
+* Real-world S3 misconfiguration risks
 
-Using Boto3 for AWS automation
+* Using Boto3 for AWS automation
 
-Handling AWS API errors safely
+* Handling AWS API errors safely
 
-DevSecOps mindset & security-first design
+* DevSecOps mindset & security-first design
